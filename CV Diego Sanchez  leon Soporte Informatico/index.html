@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Diego Sánchez León - Soporte Informático | Analista Programador</title>
+    <meta name="description" content="Portafolio profesional de Diego Sánchez León. Especialista en Soporte Informático, Help Desk, y Análisis de Sistemas.">
+    <!-- Open Graph -->
+    <meta property="og:title" content="Diego Sánchez León - CV Portfolio">
+    <meta property="og:description" content="Soporte Informático | Analista Programador. Resolución de incidentes, automatización y mantenimiento TI.">
+    <meta property="og:type" content="website">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+    
+    <!-- Boxicons for icons -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+    
+    <link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+</head>
+<body class="dark-mode">
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="loader"></div>
+    </div>
+
+    <!-- Navigation -->
+    <header class="navbar">
+        <nav class="container">
+            <div class="logo">
+                <span class="logo-text">DSL<span>.</span></span>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home" class="active" data-i18n-key="nav.home">Inicio</a></li>
+                <li><a href="#about" data-i18n-key="nav.about">Sobre Mí</a></li>
+                <li><a href="#skills" data-i18n-key="nav.skills">Habilidades</a></li>
+                <li><a href="#experience" data-i18n-key="nav.experience">Experiencia</a></li>
+                <li><a href="#projects" data-i18n-key="nav.projects">Proyectos</a></li>
+                <li><a href="#contact" data-i18n-key="nav.contact">Contacto</a></li>
+            </ul>
+            <div class="nav-actions">
+                <button id="lang-toggle" class="btn-icon" title="Change Language">
+                    <span class="lang-text">EN</span>
+                </button>
+                <div class="mobile-menu-btn">
+                    <i class='bx bx-menu'></i>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="container hero-content">
+                <div class="hero-text-area">
+                    <h2 class="hero-subtitle" id="hero-title">Soporte Informático | Analista Programador</h2>
+                    <h1 class="hero-title" id="hero-name">Diego Sánchez León</h1>
+                    <p class="hero-description" id="hero-summary">
+                        Especialista en Soporte TI...
+                    </p>
+                    <div class="hero-btns">
+                        <button id="export-pdf" class="btn btn-primary">
+                            <i class='bx bxs-file-pdf'></i> <span id="btn-download">Descargar CV (PDF)</span>
+                        </button>
+                        <a href="#" class="btn btn-outline" target="_blank" id="btn-github">
+                            <i class='bx bxl-github'></i> <span>GitHub</span>
+                        </a>
+                    </div>
+                </div>
+                <div class="hero-image-area">
+                    <div class="blob-wrapper">
+                        <div class="blob">
+                            <img src="assets/img/avatar.svg" alt="Diego Sánchez León" id="hero-avatar">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="scroll-down">
+                <a href="#about"><i class='bx bx-chevron-down'></i></a>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about section">
+            <div class="container">
+                <div class="section-title-wrapper">
+                    <h2 class="section-title" id="about-title">Sobre Mí</h2>
+                    <div class="underline"></div>
+                </div>
+                <div class="about-grid">
+                    <div class="about-text">
+                        <p id="about-description">Soy un profesional...</p>
+                        <h3 id="offer-title">Lo que ofrezco:</h3>
+                        <ul class="offer-list" id="offer-list">
+                            <!-- JS injected -->
+                        </ul>
+                    </div>
+                    <div class="about-stats">
+                        <div class="stat-card">
+                            <i class='bx bx-check-shield'></i>
+                            <h3>+4 Años</h3>
+                            <p>Experiencia TI</p>
+                        </div>
+                        <div class="stat-card">
+                            <i class='bx bx-code-alt'></i>
+                            <h3>10+ Proyectos</h3>
+                            <p>Automatización</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills section bg-alt">
+            <div class="container">
+                <div class="section-title-wrapper">
+                    <h2 class="section-title" id="skills-title">Habilidades Técnicas</h2>
+                    <div class="underline"></div>
+                </div>
+                <div class="skills-grid" id="skills-container">
+                    <!-- JS injected categories -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Experience Section -->
+        <section id="experience" class="experience section">
+            <div class="container">
+                <div class="section-title-wrapper">
+                    <h2 class="section-title" id="experience-title">Experiencia Profesional</h2>
+                    <div class="underline"></div>
+                </div>
+                <div class="timeline" id="experience-container">
+                    <!-- JS injected -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Tools Section (Visual Logos) -->
+        <section id="tools" class="tools section bg-alt">
+            <div class="container">
+                <div class="section-title-wrapper">
+                    <h2 class="section-title" id="tools-title">Herramientas que uso en Soporte TI</h2>
+                    <div class="underline"></div>
+                </div>
+                <div class="tools-flex" id="tools-container">
+                    <!-- IT Support Tools -->
+                    <div class="tool-tag" title="Windows Server"><i class='bx bxl-windows'></i> Windows</div>
+                    <div class="tool-tag" title="Linux Systems"><i class='bx bxl-tux'></i> Linux</div>
+                    <div class="tool-tag" title="Microsoft 365"><i class='bx bxl-microsoft'></i> Office 365</div>
+                    <div class="tool-tag" title="Git Control"><i class='bx bxl-git'></i> Git</div>
+                    <div class="tool-tag" title="ITSM Management"><i class='bx bx-task'></i> GLPI/Jira</div>
+                    <div class="tool-tag" title="Remote Desktop"><i class='bx bx-slideshow'></i> AnyDesk/RDP</div>
+                    <div class="tool-tag" title="Cloud Support"><i class='bx bxl-azure'></i> Azure AD</div>
+                    <div class="tool-tag" title="Powershell Automation"><i class='bx bx-terminal'></i> PowerShell</div>
+                    <div class="tool-tag" title="Coding Support"><i class='bx bxl-visual-studio'></i> VS Code</div>
+                    <div class="tool-tag" title="Networking"><i class='bx bx-wifi'></i> Wireshark</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects section">
+            <div class="container">
+                <div class="section-title-wrapper">
+                    <h2 class="section-title" id="projects-title">Proyectos Destacados</h2>
+                    <div class="underline"></div>
+                </div>
+                <div class="projects-grid" id="projects-container">
+                    <!-- JS injected -->
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact section bg-alt">
+            <div class="container">
+                <div class="section-title-wrapper">
+                    <h2 class="section-title" id="contact-title">Contacto</h2>
+                    <div class="underline"></div>
+                </div>
+                <div class="contact-card">
+                    <form id="contact-form" class="contact-form">
+                        <div class="form-group">
+                            <input type="text" id="form-name" placeholder="Nombre Completo" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="form-email" placeholder="Correo Electrónico" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="form-message" rows="5" placeholder="Tu mensaje..." required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-block">
+                            <i class='bx bx-send'></i> <span id="btn-send">Enviar Mensaje</span>
+                        </button>
+                    </form>
+                    <div class="contact-social">
+                        <a href="#" class="social-icon" title="LinkedIn"><i class='bx bxl-linkedin'></i></a>
+                        <a href="#" class="social-icon" title="GitHub"><i class='bx bxl-github'></i></a>
+                        <a href="#" class="social-icon" title="WhatsApp"><i class='bx bxl-whatsapp'></i></a>
+                        <a href="mailto:diego@example.com" class="social-icon" title="Email"><i class='bx bx-envelope'></i></a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <p>&copy; 2026 <strong>Diego Sánchez León</strong>. <span id="footer-rights">Todos los derechos reservados.</span></p>
+                <div class="footer-bottom-links">
+                    <a href="#home">Inicio</a>
+                    <a href="#about">CV</a>
+                    <a href="https://github.com" target="_blank">Repository</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to top -->
+    <a href="#" class="back-to-top"><i class='bx bx-up-arrow-alt'></i></a>
+
+    <!-- Custom JS -->
+    <script type="module" src="assets/js/main.js"></script>
+</body>
+</html>
